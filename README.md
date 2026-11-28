@@ -7,6 +7,12 @@
 
 Offline desktop application for real-time multilingual meeting speech-to-text, floating caption overlay, SQLite transcript persistence, and local AI translation powered by **Whisper.cpp** + **Ollama** inside a **Tauri v2** shell.
 
+<p align="center">
+  <img src="assets/quickstart-demo.svg" alt="rt-translator-desktop Quickstart Demo" width="840" />
+</p>
+
+**One-line Quickstart:** `git clone https://github.com/tranhoangtu-it/rt-translator-desktop.git && cd rt-translator-desktop && npm install && npm run tauri dev`
+
 ## Architecture
 
 ```
